@@ -1,0 +1,27 @@
+{
+  "wallet_address": "YOUR_WALLET_ADDRESS_HERE",
+  "auth_token": "YOUR_AUTH_TOKEN_HERE",
+  "settings": {
+    "auto_complete_tasks": true,
+    "auto_claim_rewards": true,
+    "daily_checkin": true,
+    "delay_between_tasks": 2,
+    "max_retries": 3
+  },
+  "schedule": {
+    "enabled": true,
+    "time": "08:00",
+    "timezone": "Asia/Jakarta"
+  },
+  "notifications": {
+    "telegram": {
+      "enabled": false,
+      "bot_token": "",
+      "chat_id": ""
+    },
+    "discord": {
+      "enabled": false,
+      "webhook_url": ""
+    }
+  }
+}
